@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>دیدگر — MVP ترجمه زنده (Vercel-ready)</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <!-- Tesseract CDN (stable) -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@2.1.5/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header><h1>Didgar — Live Translation (MVP)</h1></header>
+    <main>
+      <section class="card">
+        <h2>OCR از عکس</h2>
+        <input id="image-input" type="file" accept="image/*" />
+        <div id="original-image-container"></div>
+        <div id="extracted-text" class="box"></div>
+        <button id="ocr-run">خواندن و ترجمه تصویر</button>
+      </section>
+
+      <section class="card">
+        <h2>ضبط صدا و ترجمه</h2>
+        <button id="record-btn">🎤 ضبط 6 ثانیه</button>
+        <div id="speech-status" class="muted">آماده</div>
+        <div id="recognized-text" class="box"></div>
+        <div id="translated-speech" class="box"></div>
+        <select id="speech-target-lang">
+          <option value="en">English</option>
+          <option value="fa" selected>فارسی</option>
+          <option value="ar">العربية</option>
+        </select>
+        <button id="play-translation" data-play-translation>🔊 پخش ترجمه</button>
+      </section>
+
+      <section class="card">
+        <h2>متن → ترجمه</h2>
+        <textarea id="source-text" rows="4" placeholder="متن را اینجا وارد کنید"></textarea>
+        <select id="target-lang">
+          <option value="en">English</option>
+          <option value="fa" selected>فارسی</option>
+          <option value="ar">العربية</option>
+        </select>
+        <button id="translate-btn">ترجمه کن</button>
+        <div id="translation-result" class="box"></div>
+      </section>
+
+      <section class="card">
+        <h2>وضعیت Provider</h2>
+        <div id="provider-status" class="box">در حال بررسی کلیدهای سرویس ...</div>
+      </section>
+    </main>
+
+    <footer><small>در Vercel تنظیم کن: OPENAI_API_KEY و/یا DEEPL_API_KEY. (ElevenLabs برای TTS اختیاری)</small></footer>
+  </div>
+
+  <script src="/integrated_app_final.js"></script>
+</body>
+</html>

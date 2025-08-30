@@ -1,0 +1,7 @@
+body{font-family:Tahoma,Arial,Helvetica,sans-serif;background:#071028;color:#eef2ff;margin:0;padding:24px}
+.app{max-width:980px;margin:0 auto}
+header h1{margin:0 0 14px 0}
+.card{background:rgba(255,255,255,0.04);padding:16px;border-radius:12px;margin-bottom:14px}
+.box{background:rgba(0,0,0,0.35);padding:10px;border-radius:8px;margin-top:8px;min-height:40px}
+button,select,textarea,input{font-size:14px;padding:8px;border-radius:8px;margin-top:8px}
+.muted{color:#9aa4b2;margin-top:8px}
